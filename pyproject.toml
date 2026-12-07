@@ -28,7 +28,7 @@ Homepage = "https://github.com/szl-holdings/khipu-x1"
 Source = "https://github.com/szl-holdings/khipu-x1"
 Issues = "https://github.com/szl-holdings/khipu-x1/issues"
 Changelog = "https://github.com/szl-holdings/khipu-x1/releases"
-Hugging Face = "https://huggingface.co/SZLHOLDINGS"
+"Hugging Face" = "https://huggingface.co/SZLHOLDINGS"
 
 
 [tool.setuptools.packages.find]
