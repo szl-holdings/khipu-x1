@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.3 (2026-12-07)
+
+### Changed
+
+- Add the Hugging Face organization URL to package metadata.
+
+### Fixed
+
+- Quote the Hugging Face URL key to preserve valid TOML.
+
 ## 0.1.2 (2026-11-17)
 
 ### Fixed
