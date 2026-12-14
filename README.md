@@ -41,7 +41,19 @@ the input location; callers that reopen it must verify those bytes again.
 [Product](https://a-11-oy.com) · [Proof](https://a11oy.net) · [GitHub organization](https://github.com/szl-holdings)
 <!-- /szl:header -->
 
+## Scope and data boundary
+
+This repository is a software reference and future hardware workspace. It authorizes one owner prototype only. A non-clinical designation and any patient-data, PHI, or synthetic-only data rules are not stated and are UNKNOWN.
+
 ## Quick start
+
+## What this is NOT
+
+- It is not a fabricated chip and does not claim performance superiority.
+- Current hardware is UNAVAILABLE; the target FPGA is not selected.
+- Package verification does not execute or qualify the graph, authenticate its author, or establish hardware readiness.
+- The returned path is only the input location; callers that reopen it must verify those bytes again.
+- No production tooling, mass-production order or ASIC tapeout is authorized.
 
 ```bash
 python -m venv .venv
